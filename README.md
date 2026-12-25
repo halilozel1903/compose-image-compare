@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/compose-image-compare/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/compose-image-compare/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/compose-image-compare"><img src="https://jitpack.io/v/halilozel1903/compose-image-compare.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white" alt="minSdk 24">
   <img src="https://img.shields.io/badge/phone%20%26%20tablet-ready-2B5BD7" alt="Phone and tablet">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
@@ -73,10 +73,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.compose-image-compare:compose-image-compare:1.0.0")
+    implementation("com.github.halilozel1903.compose-image-compare:compose-image-compare:1.1.0")
 
     // Pure Kotlin logic only (divider and zoom math):
-    // implementation("com.github.halilozel1903.compose-image-compare:compose-image-compare-core:1.0.0")
+    // implementation("com.github.halilozel1903.compose-image-compare:compose-image-compare-core:1.1.0")
 }
 ```
 
@@ -226,9 +226,20 @@ adb shell am start -n io.github.halilozel1903.imagecompare.sample/.MainActivity 
 | `image-compare` | Compose: `ImageCompare`, `rememberImageCompareState`, `ImageCompareDefaults`. Published as `compose-image-compare` |
 | `sample` | An editor for phones and a gallery for tablets, with screenshot scenes |
 
+## Requirements
+
+- Android with `minSdk` 24 or higher
+- `compileSdk` 37.1 or higher (Compose BOM 2026.12 asks for it)
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · `pointerInput` gestures, `graphicsLayer` zoom and draw-phase clipping · Material 3 in the sample · GitHub Actions with Android emulators
+Kotlin 2.5 · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · `pointerInput` gestures, `graphicsLayer` zoom and draw-phase clipping · Material 3 in the sample · GitHub Actions with Android emulators
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
